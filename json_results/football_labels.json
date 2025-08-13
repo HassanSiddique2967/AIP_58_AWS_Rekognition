@@ -1,0 +1,382 @@
+{
+  "Labels": [
+    {
+      "Name": "Ball",
+      "Confidence": 99.80257415771484,
+      "Instances": [],
+      "Parents": [],
+      "Aliases": [],
+      "Categories": [
+        {
+          "Name": "Sports"
+        }
+      ]
+    },
+    {
+      "Name": "Football",
+      "Confidence": 99.80257415771484,
+      "Instances": [],
+      "Parents": [
+        {
+          "Name": "Sport"
+        }
+      ],
+      "Aliases": [],
+      "Categories": [
+        {
+          "Name": "Sports"
+        }
+      ]
+    },
+    {
+      "Name": "Soccer",
+      "Confidence": 99.80257415771484,
+      "Instances": [],
+      "Parents": [
+        {
+          "Name": "Football"
+        },
+        {
+          "Name": "Sport"
+        }
+      ],
+      "Aliases": [],
+      "Categories": [
+        {
+          "Name": "Sports"
+        }
+      ]
+    },
+    {
+      "Name": "Soccer Ball",
+      "Confidence": 99.80257415771484,
+      "Instances": [
+        {
+          "BoundingBox": {
+            "Width": 0.0745043158531189,
+            "Height": 0.10922259837388992,
+            "Left": 0.6789722442626953,
+            "Top": 0.817137598991394
+          },
+          "Confidence": 99.80257415771484
+        }
+      ],
+      "Parents": [
+        {
+          "Name": "Ball"
+        },
+        {
+          "Name": "Football"
+        },
+        {
+          "Name": "Soccer"
+        },
+        {
+          "Name": "Sport"
+        }
+      ],
+      "Aliases": [],
+      "Categories": [
+        {
+          "Name": "Sports"
+        }
+      ]
+    },
+    {
+      "Name": "Sport",
+      "Confidence": 99.80257415771484,
+      "Instances": [],
+      "Parents": [],
+      "Aliases": [
+        {
+          "Name": "Sports"
+        }
+      ],
+      "Categories": [
+        {
+          "Name": "Sports"
+        }
+      ]
+    },
+    {
+      "Name": "Clothing",
+      "Confidence": 99.79407501220703,
+      "Instances": [],
+      "Parents": [],
+      "Aliases": [
+        {
+          "Name": "Apparel"
+        }
+      ],
+      "Categories": [
+        {
+          "Name": "Apparel and Accessories"
+        }
+      ]
+    },
+    {
+      "Name": "Footwear",
+      "Confidence": 99.79407501220703,
+      "Instances": [],
+      "Parents": [
+        {
+          "Name": "Clothing"
+        }
+      ],
+      "Aliases": [],
+      "Categories": [
+        {
+          "Name": "Apparel and Accessories"
+        }
+      ]
+    },
+    {
+      "Name": "Shoe",
+      "Confidence": 99.79407501220703,
+      "Instances": [
+        {
+          "BoundingBox": {
+            "Width": 0.05676615238189697,
+            "Height": 0.1501852422952652,
+            "Left": 0.08005141466856003,
+            "Top": 0.6282320618629456
+          },
+          "Confidence": 99.79407501220703
+        },
+        {
+          "BoundingBox": {
+            "Width": 0.07699652761220932,
+            "Height": 0.07367846369743347,
+            "Left": 0.025759516283869743,
+            "Top": 0.8961246609687805
+          },
+          "Confidence": 98.0174560546875
+        },
+        {
+          "BoundingBox": {
+            "Width": 0.06743090599775314,
+            "Height": 0.08444537222385406,
+            "Left": 0.6275854706764221,
+            "Top": 0.834132194519043
+          },
+          "Confidence": 97.48403930664062
+        },
+        {
+          "BoundingBox": {
+            "Width": 0.06253055483102798,
+            "Height": 0.10332360863685608,
+            "Left": 0.24502193927764893,
+            "Top": 0.623218834400177
+          },
+          "Confidence": 70.89031982421875
+        }
+      ],
+      "Parents": [
+        {
+          "Name": "Clothing"
+        },
+        {
+          "Name": "Footwear"
+        }
+      ],
+      "Aliases": [],
+      "Categories": [
+        {
+          "Name": "Apparel and Accessories"
+        }
+      ]
+    },
+    {
+      "Name": "Person",
+      "Confidence": 99.4865493774414,
+      "Instances": [
+        {
+          "BoundingBox": {
+            "Width": 0.4608725607395172,
+            "Height": 0.8534973859786987,
+            "Left": 0.24035334587097168,
+            "Top": 0.06478237360715866
+          },
+          "Confidence": 98.41341400146484
+        },
+        {
+          "BoundingBox": {
+            "Width": 0.4108296036720276,
+            "Height": 0.9309014081954956,
+            "Left": 0.02317349798977375,
+            "Top": 0.04097168147563934
+          },
+          "Confidence": 98.12054443359375
+        },
+        {
+          "BoundingBox": {
+            "Width": 0.06911572068929672,
+            "Height": 0.39535820484161377,
+            "Left": 0.3708462715148926,
+            "Top": 0.32266852259635925
+          },
+          "Confidence": 96.15487670898438
+        },
+        {
+          "BoundingBox": {
+            "Width": 0.09980224817991257,
+            "Height": 0.1987440139055252,
+            "Left": 0.7372737526893616,
+            "Top": 0.04410568252205849
+          },
+          "Confidence": 87.83853149414062
+        },
+        {
+          "BoundingBox": {
+            "Width": 0.10488151013851166,
+            "Height": 0.16477002203464508,
+            "Left": 0.811203122138977,
+            "Top": 0.0758354514837265
+          },
+          "Confidence": 87.19267272949219
+        },
+        {
+          "BoundingBox": {
+            "Width": 0.05222558602690697,
+            "Height": 0.10743145644664764,
+            "Left": 0.8545032739639282,
+            "Top": 0.6123076677322388
+          },
+          "Confidence": 73.03028869628906
+        }
+      ],
+      "Parents": [],
+      "Aliases": [
+        {
+          "Name": "Human"
+        }
+      ],
+      "Categories": [
+        {
+          "Name": "Person Description"
+        }
+      ]
+    },
+    {
+      "Name": "Playing Soccer",
+      "Confidence": 99.4865493774414,
+      "Instances": [],
+      "Parents": [
+        {
+          "Name": "Football"
+        },
+        {
+          "Name": "Person"
+        },
+        {
+          "Name": "Soccer"
+        },
+        {
+          "Name": "Sport"
+        }
+      ],
+      "Aliases": [],
+      "Categories": [
+        {
+          "Name": "Actions"
+        }
+      ]
+    },
+    {
+      "Name": "Adult",
+      "Confidence": 87.19267272949219,
+      "Instances": [
+        {
+          "BoundingBox": {
+            "Width": 0.10488151013851166,
+            "Height": 0.16477002203464508,
+            "Left": 0.811203122138977,
+            "Top": 0.0758354514837265
+          },
+          "Confidence": 87.19267272949219
+        }
+      ],
+      "Parents": [
+        {
+          "Name": "Person"
+        }
+      ],
+      "Aliases": [],
+      "Categories": [
+        {
+          "Name": "Person Description"
+        }
+      ]
+    },
+    {
+      "Name": "Male",
+      "Confidence": 87.19267272949219,
+      "Instances": [
+        {
+          "BoundingBox": {
+            "Width": 0.10488151013851166,
+            "Height": 0.16477002203464508,
+            "Left": 0.811203122138977,
+            "Top": 0.0758354514837265
+          },
+          "Confidence": 87.19267272949219
+        }
+      ],
+      "Parents": [
+        {
+          "Name": "Person"
+        }
+      ],
+      "Aliases": [],
+      "Categories": [
+        {
+          "Name": "Person Description"
+        }
+      ]
+    },
+    {
+      "Name": "Man",
+      "Confidence": 87.19267272949219,
+      "Instances": [
+        {
+          "BoundingBox": {
+            "Width": 0.10488151013851166,
+            "Height": 0.16477002203464508,
+            "Left": 0.811203122138977,
+            "Top": 0.0758354514837265
+          },
+          "Confidence": 87.19267272949219
+        }
+      ],
+      "Parents": [
+        {
+          "Name": "Adult"
+        },
+        {
+          "Name": "Male"
+        },
+        {
+          "Name": "Person"
+        }
+      ],
+      "Aliases": [],
+      "Categories": [
+        {
+          "Name": "Person Description"
+        }
+      ]
+    }
+  ],
+  "LabelModelVersion": "3.0",
+  "ResponseMetadata": {
+    "RequestId": "962205d0-46dc-432b-9d95-352509a2c211",
+    "HTTPStatusCode": 200,
+    "HTTPHeaders": {
+      "x-amzn-requestid": "962205d0-46dc-432b-9d95-352509a2c211",
+      "content-type": "application/x-amz-json-1.1",
+      "content-length": "4317",
+      "date": "Wed, 13 Aug 2025 17:14:04 GMT"
+    },
+    "RetryAttempts": 0
+  }
+}

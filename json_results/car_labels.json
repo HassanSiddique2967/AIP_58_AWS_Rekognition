@@ -1,0 +1,374 @@
+{
+  "Labels": [
+    {
+      "Name": "Machine",
+      "Confidence": 99.90432739257812,
+      "Instances": [],
+      "Parents": [],
+      "Aliases": [],
+      "Categories": [
+        {
+          "Name": "Tools and Machinery"
+        }
+      ]
+    },
+    {
+      "Name": "Wheel",
+      "Confidence": 99.90432739257812,
+      "Instances": [
+        {
+          "BoundingBox": {
+            "Width": 0.0954132080078125,
+            "Height": 0.26839181780815125,
+            "Left": 0.6133483052253723,
+            "Top": 0.5891416668891907
+          },
+          "Confidence": 98.46158599853516
+        },
+        {
+          "BoundingBox": {
+            "Width": 0.04140964150428772,
+            "Height": 0.18374134600162506,
+            "Left": 0.8783261179924011,
+            "Top": 0.44607335329055786
+          },
+          "Confidence": 97.86607360839844
+        },
+        {
+          "BoundingBox": {
+            "Width": 0.05120991915464401,
+            "Height": 0.028230946511030197,
+            "Left": 0.5884669423103333,
+            "Top": 0.4604654908180237
+          },
+          "Confidence": 91.57069396972656
+        }
+      ],
+      "Parents": [
+        {
+          "Name": "Machine"
+        }
+      ],
+      "Aliases": [],
+      "Categories": [
+        {
+          "Name": "Vehicles and Automotive"
+        }
+      ]
+    },
+    {
+      "Name": "Car",
+      "Confidence": 99.83113861083984,
+      "Instances": [
+        {
+          "BoundingBox": {
+            "Width": 0.7831396460533142,
+            "Height": 0.5564015507698059,
+            "Left": 0.14787784218788147,
+            "Top": 0.3414813280105591
+          },
+          "Confidence": 99.83113861083984
+        }
+      ],
+      "Parents": [
+        {
+          "Name": "Transportation"
+        },
+        {
+          "Name": "Vehicle"
+        }
+      ],
+      "Aliases": [
+        {
+          "Name": "Automobile"
+        }
+      ],
+      "Categories": [
+        {
+          "Name": "Vehicles and Automotive"
+        }
+      ]
+    },
+    {
+      "Name": "Transportation",
+      "Confidence": 99.83113861083984,
+      "Instances": [],
+      "Parents": [],
+      "Aliases": [],
+      "Categories": [
+        {
+          "Name": "Vehicles and Automotive"
+        }
+      ]
+    },
+    {
+      "Name": "Vehicle",
+      "Confidence": 99.83113861083984,
+      "Instances": [],
+      "Parents": [
+        {
+          "Name": "Transportation"
+        }
+      ],
+      "Aliases": [],
+      "Categories": [
+        {
+          "Name": "Vehicles and Automotive"
+        }
+      ]
+    },
+    {
+      "Name": "Coupe",
+      "Confidence": 99.525390625,
+      "Instances": [],
+      "Parents": [
+        {
+          "Name": "Car"
+        },
+        {
+          "Name": "Sports Car"
+        },
+        {
+          "Name": "Transportation"
+        },
+        {
+          "Name": "Vehicle"
+        }
+      ],
+      "Aliases": [],
+      "Categories": [
+        {
+          "Name": "Vehicles and Automotive"
+        }
+      ]
+    },
+    {
+      "Name": "Sports Car",
+      "Confidence": 99.525390625,
+      "Instances": [],
+      "Parents": [
+        {
+          "Name": "Car"
+        },
+        {
+          "Name": "Transportation"
+        },
+        {
+          "Name": "Vehicle"
+        }
+      ],
+      "Aliases": [],
+      "Categories": [
+        {
+          "Name": "Vehicles and Automotive"
+        }
+      ]
+    },
+    {
+      "Name": "Alloy Wheel",
+      "Confidence": 98.82877349853516,
+      "Instances": [],
+      "Parents": [
+        {
+          "Name": "Car"
+        },
+        {
+          "Name": "Car Wheel"
+        },
+        {
+          "Name": "Machine"
+        },
+        {
+          "Name": "Spoke"
+        },
+        {
+          "Name": "Tire"
+        },
+        {
+          "Name": "Transportation"
+        },
+        {
+          "Name": "Vehicle"
+        },
+        {
+          "Name": "Wheel"
+        }
+      ],
+      "Aliases": [],
+      "Categories": [
+        {
+          "Name": "Vehicles and Automotive"
+        }
+      ]
+    },
+    {
+      "Name": "Car Wheel",
+      "Confidence": 98.82877349853516,
+      "Instances": [],
+      "Parents": [
+        {
+          "Name": "Car"
+        },
+        {
+          "Name": "Machine"
+        },
+        {
+          "Name": "Tire"
+        },
+        {
+          "Name": "Transportation"
+        },
+        {
+          "Name": "Vehicle"
+        },
+        {
+          "Name": "Wheel"
+        }
+      ],
+      "Aliases": [],
+      "Categories": [
+        {
+          "Name": "Vehicles and Automotive"
+        }
+      ]
+    },
+    {
+      "Name": "Spoke",
+      "Confidence": 98.82877349853516,
+      "Instances": [],
+      "Parents": [
+        {
+          "Name": "Machine"
+        }
+      ],
+      "Aliases": [],
+      "Categories": [
+        {
+          "Name": "Vehicles and Automotive"
+        }
+      ]
+    },
+    {
+      "Name": "Tire",
+      "Confidence": 98.82877349853516,
+      "Instances": [],
+      "Parents": [],
+      "Aliases": [],
+      "Categories": [
+        {
+          "Name": "Vehicles and Automotive"
+        }
+      ]
+    },
+    {
+      "Name": "Bumper",
+      "Confidence": 94.65746307373047,
+      "Instances": [],
+      "Parents": [
+        {
+          "Name": "Transportation"
+        },
+        {
+          "Name": "Vehicle"
+        }
+      ],
+      "Aliases": [],
+      "Categories": [
+        {
+          "Name": "Vehicles and Automotive"
+        }
+      ]
+    },
+    {
+      "Name": "Person",
+      "Confidence": 64.1366195678711,
+      "Instances": [
+        {
+          "BoundingBox": {
+            "Width": 0.09120266139507294,
+            "Height": 0.10239023715257645,
+            "Left": 0.6311365365982056,
+            "Top": 0.3964987099170685
+          },
+          "Confidence": 64.1366195678711
+        },
+        {
+          "BoundingBox": {
+            "Width": 0.06066189333796501,
+            "Height": 0.10244458168745041,
+            "Left": 0.6773122549057007,
+            "Top": 0.39617469906806946
+          },
+          "Confidence": 57.09740447998047
+        }
+      ],
+      "Parents": [],
+      "Aliases": [
+        {
+          "Name": "Human"
+        }
+      ],
+      "Categories": [
+        {
+          "Name": "Person Description"
+        }
+      ]
+    },
+    {
+      "Name": "Windshield",
+      "Confidence": 55.936397552490234,
+      "Instances": [],
+      "Parents": [
+        {
+          "Name": "Car"
+        },
+        {
+          "Name": "Transportation"
+        },
+        {
+          "Name": "Vehicle"
+        }
+      ],
+      "Aliases": [],
+      "Categories": [
+        {
+          "Name": "Vehicles and Automotive"
+        }
+      ]
+    },
+    {
+      "Name": "Sedan",
+      "Confidence": 55.46969223022461,
+      "Instances": [],
+      "Parents": [
+        {
+          "Name": "Car"
+        },
+        {
+          "Name": "Transportation"
+        },
+        {
+          "Name": "Vehicle"
+        }
+      ],
+      "Aliases": [],
+      "Categories": [
+        {
+          "Name": "Vehicles and Automotive"
+        }
+      ]
+    }
+  ],
+  "LabelModelVersion": "3.0",
+  "ResponseMetadata": {
+    "RequestId": "69dad3b7-6e66-4cd4-8332-bab5ec30fc94",
+    "HTTPStatusCode": 200,
+    "HTTPHeaders": {
+      "x-amzn-requestid": "69dad3b7-6e66-4cd4-8332-bab5ec30fc94",
+      "content-type": "application/x-amz-json-1.1",
+      "content-length": "3779",
+      "date": "Wed, 13 Aug 2025 17:14:03 GMT"
+    },
+    "RetryAttempts": 0
+  }
+}

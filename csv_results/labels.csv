@@ -1,0 +1,36 @@
+Image,Label,Confidence
+images/car.jpg,Machine,99.9
+images/car.jpg,Wheel,99.9
+images/car.jpg,Car,99.83
+images/car.jpg,Transportation,99.83
+images/car.jpg,Vehicle,99.83
+images/car.jpg,Coupe,99.53
+images/car.jpg,Sports Car,99.53
+images/car.jpg,Alloy Wheel,98.83
+images/car.jpg,Car Wheel,98.83
+images/car.jpg,Spoke,98.83
+images/car.jpg,Tire,98.83
+images/car.jpg,Bumper,94.66
+images/car.jpg,Person,64.14
+images/car.jpg,Windshield,55.94
+images/car.jpg,Sedan,55.47
+images/dogs.jpg,Animal,99.87
+images/dogs.jpg,Canine,99.87
+images/dogs.jpg,Dog,99.87
+images/dogs.jpg,Golden Retriever,99.87
+images/dogs.jpg,Mammal,99.87
+images/dogs.jpg,Pet,99.87
+images/dogs.jpg,Puppy,84.48
+images/football.jpg,Ball,99.8
+images/football.jpg,Football,99.8
+images/football.jpg,Soccer,99.8
+images/football.jpg,Soccer Ball,99.8
+images/football.jpg,Sport,99.8
+images/football.jpg,Clothing,99.79
+images/football.jpg,Footwear,99.79
+images/football.jpg,Shoe,99.79
+images/football.jpg,Person,99.49
+images/football.jpg,Playing Soccer,99.49
+images/football.jpg,Adult,87.19
+images/football.jpg,Male,87.19
+images/football.jpg,Man,87.19
